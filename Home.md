@@ -1,6 +1,5 @@
 <details>
 <summary>I could use some help...</summary>
-<p>
 
 ```c#
 public class Order
@@ -12,7 +11,6 @@ public class Order
 }
 \```
 
-</p>
 </details>
 
 
