@@ -19,7 +19,7 @@ const functionName = async (arguments) => {
 }
 ```
 
-The returned value will always be a promise.
+There is no await statement after the return keyword, because the return value of an async function is implicitly wrapped in Promise.resolve.
 
 https://zellwk.com/blog/async-await/
 </details>
