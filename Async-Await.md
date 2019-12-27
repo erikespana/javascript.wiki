@@ -11,9 +11,9 @@
 </details>
 
 <details>
-<summary>callbacks</summary>
+<summary>Callback</summary>
 
-A callback is a function passed to another function, as an argument to be executed later.
+A function passed to another function, as an argument to be executed later.
 
 ```js
 const button = document.querySelector('button')
