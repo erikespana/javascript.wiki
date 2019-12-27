@@ -2,18 +2,24 @@ Javascript async and await in loops.
 https://www.freecodecamp.org/news/javascript-async-and-await-in-loops-30ecc5fb3939/
 
 <details>
-<summary>Asynchronous functions</summary>
+<summary>Asynchronous function</summary>
 
-Asynchronous functions contains the async keyword. The returned value will always be a promise.
+Contains the async keyword. 
 
 ```js
-const getOne = async _ => { 
-  return 1 
-} 
-
-const promise = getOne()
-console.log(promise) // Promise
+async function functionName (arguments) {
+  // Do something asynchronous
+}
 ```
+
+You can also use it in an arrow-function.
+```js
+const functionName = async (arguments) => {
+  // Do something asynchronous
+}
+```
+
+The returned value will always be a promise.
 
 https://zellwk.com/blog/async-await/
 </details>
