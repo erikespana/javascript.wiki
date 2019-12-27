@@ -3,11 +3,34 @@
 </details>
 
 <details>
-<summary></summary>
+<summary>Asynchronous functions</summary>
+
+Asynchronous functions contains the async keyword. The returned value will always be a promise.
+
+```js
+const getOne = async _ => { 
+  return 1 
+} 
+
+const promise = getOne()
+console.log(promise) // Promise
+```
+
+https://zellwk.com/blog/async-await/
 </details>
 
 <details>
-<summary></summary>
+<summary>Promise</summary>
+
+An object that will return a value in future.
+
+```js
+jeffBuysCake('black forest')
+  .then(partyAsPlanned)
+  .catch(buyCakeYourself) // Grumble Grumble... #*$%
+```
+
+https://zellwk.com/blog/js-promises/
 </details>
 
 <details>
@@ -17,6 +40,7 @@ A function passed to another function, as an argument to be executed later.
 
 ```js
 const button = document.querySelector('button')
+
 button.addEventListener('click', function(e) {
   // Adds clicked class to button
   this.classList.add('clicked')
