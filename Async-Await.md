@@ -1,6 +1,5 @@
-<details>
-<summary></summary>
-</details>
+Javascript async and await in loops.
+https://www.freecodecamp.org/news/javascript-async-and-await-in-loops-30ecc5fb3939/
 
 <details>
 <summary>Asynchronous functions</summary>
