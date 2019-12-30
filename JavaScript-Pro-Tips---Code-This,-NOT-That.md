@@ -3,6 +3,9 @@
 <details>
 <summary>Console.log()</summary>
 
+</details>
+
+
 <details>
 <summary>Template literals</summary>
 
@@ -11,6 +14,7 @@ output += `<li>${post.title}</li>`;
 ```
 
 </details>
+
 
 <details>
 <summary>forEach</summary>
@@ -26,18 +30,4 @@ posts.forEach( (post, index) => {
 });
 ```
 
-You can also use it in an arrow-function.
-```js
-const functionName = async (arguments) => {
-  // Do something asynchronous
-}
-```
-
-</details>
-
-There is no await statement after the return keyword, because the return value of an async function is implicitly wrapped in Promise.resolve.
-
-https://zellwk.com/blog/async-await/
-
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
 </details>
